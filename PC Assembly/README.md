@@ -26,19 +26,19 @@ The following photographs capture moments and activities throughout the PC Assem
 
 **Photo 1**
 
-![Photo 1](photo_6165812706515032988_y.jpeg)
+![Photo 1](photo_6165812706515032988_y.jpg)
 
 **Photo 2**
 
-![Photo 2](photo_6165812706515032990_y.jpeg)
+![Photo 2](photo_6165812706515032990_y.jpg)
 
 **Photo 3**
 
-![Photo 3](photo_6165812706515032986_y.jpeg)
+![Photo 3](photo_6165812706515032986_y.jpg)
 
 **Photo 4**
 
-![Photo 4](photo_6165812706515032991_y.jpeg)
+![Photo 4](photo_6165812706515032991_y.jpg)
 
 ## Key Takeaways & Lessons Learned
 

@@ -12,7 +12,7 @@ This section highlights the main topics, knowledge, and valuable lessons gained 
 
 ## Poster
 
-[Industry Talk Poster]({10F391A1-F5B9-4548-B46B-8AB43A8EE8CE}
+[Industry Talk Poster]({10F391A1-F5B9-4548-B46B-8AB43A8EE8CE.png}
 
 ## About the Talk
 

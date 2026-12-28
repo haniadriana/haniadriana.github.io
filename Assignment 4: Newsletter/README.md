@@ -16,11 +16,11 @@ The session explored the changing landscape of Computer Science and Information 
 
 **Newsletter 1**
 
-![Newsletter 1](Screenshot_28-12-2026_205036_.jpg)
+![Newsletter 1](Screenshot_28-12-2026_205036_.jpeg)
 
 **Newsletter 2**
 
-![Newsletter 2](Screenshot_28-12-2026_205050_.jpg)
+![Newsletter 2](Screenshot_28-12-2026_205050_.jpeg)
 
 ## About the Talk
 
